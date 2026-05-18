@@ -1,0 +1,22 @@
+@model MvcTodoApp.Models.TaskItem
+
+<h1>تعديل المهمة</h1>
+
+<form method="post" asp-action="EditTask">
+    <input type="hidden" asp-for="Id" />
+
+    <div>
+        <label asp-for="Title">عنوان المهمة:</label>
+        <input asp-for="Title" />
+    </div>
+
+    <div>
+        <label asp-for="IsComplete">مكتملة:</label>
+        <input asp-for="IsComplete" type="checkbox" />
+    </div>
+
+    <div>
+        <button type="submit">حفظ</button>
+        <a asp-action="Index">إلغاء</a>
+    </div>
+</form>
